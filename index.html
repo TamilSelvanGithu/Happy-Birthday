@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- confetti library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 id="title">Wish You Happy Birthday</h1>
+      <p id="subtitle">Wishing you a day filled with love, laughter & cake 🎂</p>
+    </header>
+
+    <main>
+      <div class="card">
+        <div class="photo-frame">
+          <img id="friendPhoto" src="friend.jpg" alt="Friend photo" onerror="this.src='https://via.placeholder.com/360x360?text=Your+Friend'"/>
+        </div>
+
+        <div class="message">
+          <h2 id="greeting">Happy Birthday, <span id="namePlaceholder">Ponvishnuvarthini J</span></h2>
+          <p id="personalLine">May your day be as awesome as you are.</p>
+
+          <div class="controls">
+            <button id="confettiBtn">🎊 Throw Confetti</button>
+            <button id="playSongBtn">▶️ Play Song</button>
+            <button id="shareBtn">🔗 Share</button>
+          </div>
+
+                 </div>
+      </div>
+    </main>
+
+  
+    <!-- balloons -->
+    <div class="balloon-wrap" aria-hidden="true">
+      <div class="balloon b1"></div>
+      <div class="balloon b2"></div>
+      <div class="balloon b3"></div>
+      <div class="balloon b4"></div>
+      <div class="balloon b5"></div>
+    </div>
+
+  </div>
+
+  <!-- Optional background music (replace src with your file or remove) -->
+  <audio id="bgSong" loop>
+    <source src="happy_birthday.mp3" type="audio/mpeg">
+    <!-- If you don't have a file, it's fine — button will be disabled automatically -->
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
